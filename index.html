@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sievesoft | Software development and AI consulting</title>
+    <meta name="description" content="Sievesoft is the software development and AI consulting branch of Sievestone. We build optimization engines, LLM-powered systems and intelligent automation, and the software around them.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Sievesoft">
+    <meta property="og:title" content="Sievesoft | Software development and AI consulting">
+    <meta property="og:description" content="Optimization engines, LLM-powered systems and intelligent automation, with the software that puts them to work.">
+    <meta name="theme-color" content="#fafafa">
+    <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="assets/fonts/outfit-latin.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+
+<body>
+
+<!-- The sieve mark, shared with Sievestone. Drawn once, reused with <use>. -->
+<svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false">
+    <symbol id="mark" viewBox="0 0 45.3 45.3">
+        <g fill="currentColor">
+            <rect x="10.24" y="4.97" width="3.55" height="3.55"/><rect x="13.79" y="4.97" width="3.55" height="3.55"/><rect x="20.88" y="4.97" width="3.55" height="3.55"/><rect x="27.97" y="4.97" width="3.55" height="3.55"/>
+            <rect x="6.7" y="8.51" width="3.55" height="3.55"/><rect x="13.79" y="8.51" width="3.55" height="3.55"/><rect x="35.06" y="8.51" width="3.55" height="3.55"/><rect x="27.97" y="8.51" width="3.55" height="3.55"/>
+            <rect x="13.79" y="12.06" width="3.55" height="3.55"/><rect x="35.06" y="12.06" width="3.55" height="3.55"/>
+            <rect x="6.7" y="15.6" width="3.55" height="3.55"/><rect x="27.97" y="15.6" width="3.55" height="3.55"/>
+            <rect x="6.7" y="19.15" width="3.55" height="3.55"/><rect x="13.79" y="19.15" width="3.55" height="3.55"/><rect x="27.97" y="19.15" width="3.55" height="3.55"/>
+            <rect x="13.79" y="22.69" width="3.55" height="3.55"/><rect x="35.06" y="22.69" width="3.55" height="3.55"/>
+            <rect x="6.7" y="26.24" width="3.55" height="3.55"/><rect x="27.97" y="26.24" width="3.55" height="3.55"/>
+            <rect x="6.7" y="29.78" width="3.55" height="3.55"/><rect x="13.79" y="29.78" width="3.55" height="3.55"/><rect x="35.06" y="29.78" width="3.55" height="3.55"/>
+            <rect x="13.79" y="33.24" width="3.55" height="3.55"/><rect x="35.06" y="33.24" width="3.55" height="3.55"/>
+            <rect x="27.97" y="36.78" width="3.55" height="3.55"/>
+        </g>
+        <path fill="currentColor" opacity="0.55" d="M42.57,1.39c.73,0,1.33.6,1.33,1.33v39.85c0,.73-.6,1.33-1.33,1.33H2.73c-.73,0-1.33-.6-1.33-1.33V2.73c0-.73.6-1.33,1.33-1.33h39.85M42.57,0H2.73C1.22,0,0,1.22,0,2.73v39.85c0,1.51,1.22,2.73,2.73,2.73h39.85c1.51,0,2.73-1.22,2.73-2.73V2.73c0-1.51-1.22-2.73-2.73-2.73h0Z"/>
+    </symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<!-- ===== Header ===== -->
+<header class="site-header" id="top">
+    <a href="#top" class="brand" aria-label="Sievesoft, back to top">
+        <svg class="brand-mark" aria-hidden="true"><use href="#mark"/></svg>
+        <span class="brand-name">Sievesoft</span>
+    </a>
+    <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="site-nav">Menu</button>
+    <nav class="site-nav" id="site-nav" aria-label="Main">
+        <ul>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#approach">Approach</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<main id="main">
+
+    <!-- ===== Hero ===== -->
+    <section class="hero">
+        <div class="hero-text">
+            <p class="eyebrow">Software development and AI consulting</p>
+            <h1>Applied AI, engineered to work.</h1>
+            <p class="lead">Sievesoft designs and builds optimization engines, LLM-powered systems and intelligent automation, along with the software that puts them in people’s hands. We work with you from the first question to a system running in production.</p>
+            <div class="actions">
+                <a class="button button-primary" href="#contact">Start a conversation</a>
+                <a class="button" href="#services">What we do</a>
+            </div>
+            <p class="hero-parent">A <a href="https://www.sievestone.com/" target="_blank" rel="noopener">Sievestone</a> company, with offices in Nicosia and Athens.</p>
+        </div>
+
+        <figure class="sieve">
+            <div class="sieve-head" aria-hidden="true">
+                <span>Sieve of Eratosthenes</span>
+                <span>n = 1 to 100</span>
+            </div>
+            <div class="sieve-grid" id="sieve-grid" aria-hidden="true"></div>
+            <div class="sieve-foot">
+                <span class="sieve-status" id="sieve-status" aria-hidden="true">Ready.</span>
+                <button type="button" class="sieve-run" id="sieve-run">Run again</button>
+            </div>
+            <figcaption>The sieve finds every prime by striking out the multiples of each one it meets. Our name comes from it, and so does our method: remove what doesn’t hold, keep what does.</figcaption>
+        </figure>
+    </section>
+
+    <!-- ===== Services ===== -->
+    <section class="band" id="services">
+        <div class="band-label">
+            <h2>Services</h2>
+            <p>What we build and advise on.</p>
+        </div>
+        <div class="band-body">
+            <ul class="services">
+                <li>
+                    <h3>AI consulting</h3>
+                    <p>Find where AI will pay for itself in your organization, and where it won’t. We assess feasibility on your own data, review vendors and architectures, and carry out technical due diligence for investors and boards.</p>
+                </li>
+                <li>
+                    <h3>Large-scale optimization</h3>
+                    <p>Routing, scheduling, allocation and planning problems with thousands of variables and real operating constraints. We model them rigorously and deliver solvers that return decisions people can act on, in the time they have.</p>
+                </li>
+                <li>
+                    <h3>LLM-powered systems</h3>
+                    <p>Assistants and agents grounded in your documents and connected to your tools. We design the retrieval, the guardrails and the evaluation, so you know how the system behaves before your users do.</p>
+                </li>
+                <li>
+                    <h3>Intelligent automation</h3>
+                    <p>Repetitive, document-heavy work handed to software, with people kept in the loop where judgment matters. We map the process first, then automate the steps that repay it.</p>
+                </li>
+                <li>
+                    <h3>Custom software development</h3>
+                    <p>Web and mobile applications, data platforms and integrations, built by engineers who also understand the models inside them. You get tested code, documentation and a handover your team can maintain.</p>
+                </li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- ===== Approach ===== -->
+    <section class="band" id="approach">
+        <div class="band-label">
+            <h2>Approach</h2>
+            <p>How an engagement runs.</p>
+        </div>
+        <div class="band-body">
+            <ol class="steps">
+                <li>
+                    <h3>Frame</h3>
+                    <p>We start from the decision or process you want to improve and agree how success will be measured, before any model is chosen.</p>
+                </li>
+                <li>
+                    <h3>Prototype</h3>
+                    <p>Early in the engagement you get a working prototype on your own data. It shows what is achievable and what it will take to get there.</p>
+                </li>
+                <li>
+                    <h3>Build</h3>
+                    <p>We engineer the production system: tested, monitored, secure and integrated with what you already run.</p>
+                </li>
+                <li>
+                    <h3>Measure and hand over</h3>
+                    <p>We compare results against the measure agreed at the start, document the system and train your team to own it.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <!-- ===== About ===== -->
+    <section class="band" id="about">
+        <div class="band-label">
+            <h2>About</h2>
+            <p>Part of Sievestone.</p>
+        </div>
+        <div class="band-body about">
+            <div class="about-text">
+                <p class="statement">Sievesoft is the software development and AI consulting branch of Sievestone, a multidisciplinary investment firm with offices in Cyprus and Greece.</p>
+                <p>Sievestone was founded by academics, engineers and entrepreneurs. It invests in applied AI and digital ventures, alongside real estate and hospitality.</p>
+                <p>That background shapes how we work. We bring research methods in optimization and machine learning, and the engineering discipline to turn them into software that runs every day.</p>
+                <p><a href="https://www.sievestone.com/" target="_blank" rel="noopener">Visit Sievestone</a></p>
+            </div>
+            <div class="about-side">
+                <h3>Also in the Sievestone technology portfolio</h3>
+                <dl class="portfolio">
+                    <div>
+                        <dt><a href="https://www.acutecare.ai/" target="_blank" rel="noopener">Acutecare.ai</a></dt>
+                        <dd>An AI-powered clinical platform for acute care settings.</dd>
+                    </div>
+                    <div>
+                        <dt><a href="https://ddpit.com/" target="_blank" rel="noopener">DDPit</a></dt>
+                        <dd>A B2B procurement and supply-chain platform.</dd>
+                    </div>
+                    <div>
+                        <dt><a href="https://conscium.com/" target="_blank" rel="noopener">Conscium</a></dt>
+                        <dd>Evaluation and alignment for agent-based AI.</dd>
+                    </div>
+                </dl>
+            </div>
+        </div>
+    </section>
+</main>
+
+<!-- ===== Contact / footer ===== -->
+<footer class="contact" id="contact">
+    <div class="contact-main">
+        <h2>Tell us what you are trying to solve.</h2>
+        <p class="contact-lead">Write to us, or call either office.</p>
+        <p class="contact-mail"><a href="mailto:info@sievestone.com">info@sievestone.com</a></p>
+    </div>
+    <div class="contact-offices">
+        <address>
+            <strong>Cyprus headquarters</strong><br>
+            71 Akropoleos, Kantara Court, Floor 1, Office 11<br>
+            Strovolos, Nicosia, Cyprus<br>
+            <a href="tel:+35722458270">(+357) 22 458270</a>
+        </address>
+        <address>
+            <strong>Greece branch</strong><br>
+            Athanasiou Diakou 16, Athens 11742, Greece<br>
+            <a href="tel:+302168090763">(+30) 216 809 0763</a>
+        </address>
+    </div>
+    <div class="contact-legal">
+        <span>© <span id="year">2026</span> Sievesoft, the software and AI branch of <a href="https://www.sievestone.com/" target="_blank" rel="noopener">Sievestone</a>.</span>
+        <span>This site sets no cookies and runs no analytics.</span>
+    </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
