@@ -7,6 +7,7 @@ It follows the same structure as the Sievestone site and shares its font, colors
 index.html        all page content
 css/main.css      all styles (color and font tokens at the top; breakpoints at 1100, 900 and 640 px)
 js/main.js        phone menu, footer year, the Sieve of Eratosthenes in the hero
+google*.html      proves ownership to Google Search Console; keep it, or access is lost
 assets/img/       favicon (the sieve mark), logo for search engines, link-sharing image
 assets/fonts/     Outfit font (SIL Open Font License), self-hosted
 ```
